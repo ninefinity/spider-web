@@ -1,0 +1,319 @@
+/* Taped journal-photo level cards (moodboard-style menu picker) */
+
+#screen-menu .journal-photos,
+#screen-menu .level-grid:has(.journal-photo) {
+  width: 100%;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(5.5rem, 1fr));
+  gap: 0.85rem 0.65rem;
+  align-items: start;
+}
+
+@media (min-width: 520px) {
+  #screen-menu .journal-photos,
+  #screen-menu .level-grid:has(.journal-photo) {
+    grid-template-columns: repeat(auto-fill, minmax(6.25rem, 1fr));
+    gap: 1rem 0.75rem;
+  }
+}
+
+#screen-menu button.level-card.journal-photo {
+  position: relative;
+  padding: 0.3rem 0.3rem 1.65rem;
+  background: #fff;
+  border: none;
+  border-radius: 2px;
+  box-shadow:
+    0 1px 2px rgba(30, 14, 4, 0.08),
+    0 6px 16px rgba(30, 14, 4, 0.14),
+    0 14px 28px rgba(30, 14, 4, 0.06);
+  cursor: pointer;
+  transform: rotate(var(--photo-tilt, 0deg));
+  transition:
+    transform var(--dur-ui, 0.2s) var(--ease-soft, cubic-bezier(0.22, 1, 0.36, 1)),
+    box-shadow var(--dur-med, 0.28s) var(--ease-soft, cubic-bezier(0.22, 1, 0.36, 1)),
+    z-index 0s;
+  display: block;
+  width: 100%;
+  text-align: left;
+  font: inherit;
+  color: inherit;
+  appearance: none;
+  -webkit-appearance: none;
+  backdrop-filter: none;
+  -webkit-backdrop-filter: none;
+  flex-direction: unset;
+  align-items: unset;
+  gap: 0;
+}
+
+#screen-menu button.level-card.journal-photo:nth-child(6n + 1) { --photo-tilt: -2.5deg; }
+#screen-menu button.level-card.journal-photo:nth-child(6n + 2) { --photo-tilt: 1.8deg; }
+#screen-menu button.level-card.journal-photo:nth-child(6n + 3) { --photo-tilt: -1.2deg; }
+#screen-menu button.level-card.journal-photo:nth-child(6n + 4) { --photo-tilt: 2.2deg; }
+#screen-menu button.level-card.journal-photo:nth-child(6n + 5) { --photo-tilt: -1.8deg; }
+#screen-menu button.level-card.journal-photo:nth-child(6n + 6) { --photo-tilt: 1deg; }
+
+#screen-menu button.level-card.journal-photo:has(.level-card-footer) {
+  padding-bottom: 1.55rem;
+}
+
+#screen-menu button.level-card.journal-photo--wordsearch:has(.level-card-footer) {
+  padding-bottom: 1.45rem;
+}
+
+#screen-menu .journal-photo__tape {
+  position: absolute;
+  top: -0.35rem;
+  left: 50%;
+  width: 2.1rem;
+  height: 0.85rem;
+  margin-left: -1.05rem;
+  background: linear-gradient(
+    180deg,
+    rgba(255, 248, 220, 0.92) 0%,
+    rgba(240, 228, 190, 0.78) 100%
+  );
+  border: 1px solid rgba(200, 185, 150, 0.35);
+  border-radius: 1px;
+  box-shadow: 0 1px 3px rgba(30, 14, 4, 0.12);
+  opacity: 0.9;
+  z-index: 2;
+  pointer-events: none;
+}
+
+#screen-menu .journal-photo:nth-child(odd) .journal-photo__tape {
+  transform: rotate(-4deg);
+  margin-left: -0.9rem;
+}
+
+#screen-menu .journal-photo:nth-child(even) .journal-photo__tape {
+  transform: rotate(3deg);
+  margin-left: -1.2rem;
+}
+
+#screen-menu .journal-photo__frame,
+#screen-menu .level-card-thumb-wrap {
+  position: relative;
+  width: 100%;
+  overflow: hidden;
+  background: #e8e2d8;
+}
+
+#screen-menu .journal-photo__play {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--font-playful, 'Fredoka', system-ui, sans-serif);
+  font-size: clamp(0.9rem, 3.8vw, 1.12rem);
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: #fff;
+  text-shadow:
+    0 2px 6px rgba(0, 0, 0, 0.55),
+    0 0 1px rgba(0, 0, 0, 0.85);
+  background: rgba(30, 14, 4, 0.32);
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity var(--dur-ui-fast, 0.15s) var(--ease-soft, cubic-bezier(0.22, 1, 0.36, 1));
+}
+
+#screen-menu .journal-photo:hover .journal-photo__play,
+#screen-menu .journal-photo:focus-visible .journal-photo__play {
+  opacity: 1;
+}
+
+#screen-menu .journal-photo:hover {
+  --photo-tilt: 0deg;
+  transform: rotate(0deg) scale(1.06);
+  box-shadow:
+    0 2px 4px rgba(30, 14, 4, 0.1),
+    0 10px 24px rgba(30, 14, 4, 0.18),
+    0 0 0 2px var(--accent-glow, rgba(224, 123, 57, 0.35));
+  z-index: 4;
+}
+
+#screen-menu .journal-photo:focus-visible {
+  outline: none;
+  box-shadow:
+    0 2px 4px rgba(30, 14, 4, 0.1),
+    0 10px 24px rgba(30, 14, 4, 0.18),
+    var(--focus-ring, 0 0 0 3px rgba(224, 123, 57, 0.45));
+}
+
+#screen-menu .journal-photo:active {
+  transform: rotate(0deg) scale(1.02);
+}
+
+#screen-menu .level-card-thumb {
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  display: block;
+  filter: saturate(0.94) contrast(1.02);
+}
+
+#screen-menu .journal-photo--blur-preview .level-card-thumb {
+  filter: blur(2px) saturate(0.94) contrast(1.02);
+  opacity: 0.85;
+  transition:
+    filter var(--dur-fast, 0.15s) ease,
+    opacity var(--dur-fast, 0.15s) ease;
+}
+
+#screen-menu .journal-photo--blur-preview:hover .level-card-thumb,
+#screen-menu .journal-photo--blur-preview:focus-visible .level-card-thumb {
+  filter: saturate(0.94) contrast(1.02);
+  opacity: 1;
+}
+
+#screen-menu .level-card-badge {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: -1.45rem;
+  padding: 0;
+  min-width: 0;
+  background: none;
+  border: none;
+  border-radius: 0;
+  box-shadow: none;
+  font-family: var(--font-typewriter, 'Special Elite', monospace);
+  font-size: 0.72rem;
+  font-weight: 400;
+  color: var(--ink-2, #5a4a3a);
+  text-align: center;
+  line-height: 1.2;
+  letter-spacing: 0.06em;
+}
+
+#screen-menu .level-card-badge::before {
+  content: "#";
+  opacity: 0.65;
+}
+
+#screen-menu .level-card-footer {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.15rem;
+  width: 100%;
+  margin-top: 0.1rem;
+  min-height: 1.35rem;
+}
+
+#screen-menu .level-card-footer .level-card-badge {
+  position: static;
+  bottom: auto;
+}
+
+#screen-menu .level-card-footer__meta {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  line-height: 1;
+}
+
+#screen-menu .level-card-thumb-placeholder {
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  background: linear-gradient(145deg, #f0ebe3, #ddd4c8);
+}
+
+/* Text label inside the photo frame */
+#screen-menu .level-card-text {
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 0.45rem 0.35rem;
+  gap: 0.2rem;
+  background: #f8f4ec;
+  text-align: center;
+}
+
+#screen-menu .level-card-text__label {
+  font-family: var(--font-playful, 'Fredoka', system-ui, sans-serif);
+  font-size: clamp(0.72rem, 2.8vw, 0.92rem);
+  font-weight: 600;
+  color: var(--ink-1, #332519);
+  line-height: 1.15;
+  letter-spacing: 0.01em;
+  word-break: break-word;
+}
+
+/* Start → goal pair inside the photo frame */
+#screen-menu .level-card-pair {
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.25rem;
+  padding: 0.4rem 0.3rem;
+  background: #f8f4ec;
+  text-align: center;
+}
+
+#screen-menu .level-card-pair__words {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  column-gap: 0.25rem;
+  row-gap: 0.15rem;
+  width: 100%;
+  line-height: 1.05;
+}
+
+#screen-menu .level-card-pair__word {
+  font-family: var(--font-playful, 'Fredoka', system-ui, sans-serif);
+  font-size: clamp(0.68rem, 2.6vw, 0.88rem);
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  word-break: break-word;
+}
+
+#screen-menu .level-card-pair__word--start {
+  color: var(--accent-deep, var(--accent, #c49a6c));
+}
+
+#screen-menu .level-card-pair__word--goal {
+  color: var(--ink-1, #332519);
+}
+
+#screen-menu .level-card-pair__arrow {
+  flex: 0 0 auto;
+  font-family: var(--font-playful, 'Fredoka', system-ui, sans-serif);
+  font-size: clamp(0.62rem, 2.2vw, 0.78rem);
+  font-weight: 700;
+  color: var(--ink-2, #786654);
+  opacity: 0.85;
+  line-height: 1;
+}
+
+#screen-menu .level-card-pair__meta {
+  display: flex;
+  justify-content: center;
+  margin-top: 0.1rem;
+}
+
+#screen-menu .level-card-pair--phrase .level-card-pair__word {
+  font-size: clamp(0.58rem, 2.2vw, 0.76rem);
+  letter-spacing: 0.01em;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  #screen-menu .journal-photo {
+    transition-duration: 0.01ms !important;
+  }
+}

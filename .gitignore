@@ -1,0 +1,11 @@
+*.local
+*.log
+*.pyc
+.DS_Store
+.cursor/
+.env
+.env.*
+.idea/
+.vscode/
+__pycache__/
+node_modules/

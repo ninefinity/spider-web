@@ -1,0 +1,46 @@
+/* Menu ↔ game screen transitions, pair with screen-transitions.js */
+
+.screen--entering {
+  animation: screen-enter 340ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.screen--leaving {
+  animation: screen-leave 260ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+@keyframes screen-enter {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@keyframes screen-leave {
+  from {
+    opacity: 1;
+    transform: none;
+  }
+  to {
+    opacity: 0;
+    transform: translateY(-8px);
+  }
+}
+
+.screen.is-transitioning .btn--start,
+.screen.is-transitioning .back-btn,
+.screen.is-transitioning .hub-back-btn,
+.screen.is-transitioning .level-card {
+  pointer-events: none;
+  opacity: 0.72;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .screen--entering,
+  .screen--leaving {
+    animation: none;
+  }
+}

@@ -1,0 +1,2983 @@
+[
+  {
+    "id": "care-family",
+    "level": "1",
+    "title": "Care Family",
+    "difficulty": "M",
+    "root": "care",
+    "derivatives": [
+      {
+        "word": "careful",
+        "from": "care",
+        "pos": "adjective",
+        "sentence": "Be careful! You shouldn't drive too fast."
+      },
+      {
+        "word": "carefully",
+        "from": "careful",
+        "pos": "adverb",
+        "sentence": "The mother carefully held her baby."
+      },
+      {
+        "word": "careless",
+        "from": "care",
+        "pos": "adjective",
+        "sentence": "He is so careless! Last week he lost his phone, now he's lost his keys!"
+      },
+      {
+        "word": "carelessly",
+        "from": "careless",
+        "pos": "adverb",
+        "sentence": "After acting carelessly, you have to deal with the consequences."
+      },
+      {
+        "word": "carelessness",
+        "from": "careless",
+        "pos": "noun",
+        "sentence": "Carelessness while driving can lead to accidents."
+      },
+      {
+        "word": "caring",
+        "from": "care",
+        "pos": "adjective",
+        "sentence": "My mother is very caring: she packs my lunch every day."
+      },
+      {
+        "word": "carer",
+        "from": "care",
+        "pos": "noun",
+        "sentence": "Ana is a professional carer; she helps elderly people."
+      },
+      {
+        "word": "carefree",
+        "from": "care",
+        "pos": "adjective",
+        "quality": "compound",
+        "sentence": "It's good to be a teenager when you're young and carefree."
+      }
+    ]
+  },
+  {
+    "id": "hope-family",
+    "level": "2",
+    "title": "Hope Family",
+    "difficulty": "S",
+    "root": "hope",
+    "derivatives": [
+      {
+        "word": "hopeful",
+        "from": "hope",
+        "pos": "adjective",
+        "sentence": "After getting a raise, Paul feels more hopeful about his career."
+      },
+      {
+        "word": "hopefully",
+        "from": "hopeful",
+        "pos": "adverb",
+        "sentence": "Hopefully, science advances, and people will find a cure for cancer."
+      },
+      {
+        "word": "hopeless",
+        "from": "hope",
+        "pos": "adjective",
+        "sentence": "Max is a hopeless romantic. He has no idea how to flirt!"
+      },
+      {
+        "word": "hopelessly",
+        "from": "hopeless",
+        "pos": "adverb",
+        "sentence": "The sailor was hopelessly lost in the middle of the ocean."
+      },
+      {
+        "word": "hopelessness",
+        "from": "hopeless",
+        "pos": "noun",
+        "sentence": "After being alone at the airport with no money, all I felt was hopelessness."
+      }
+    ]
+  },
+  {
+    "id": "love-family",
+    "level": "3",
+    "title": "Love Family",
+    "difficulty": "M",
+    "root": "love",
+    "derivatives": [
+      {
+        "word": "lover",
+        "from": "love",
+        "pos": "noun",
+        "sentence": "He is a music lover; he goes to concerts every Friday."
+      },
+      {
+        "word": "lovely",
+        "from": "love",
+        "pos": "adjective",
+        "sentence": "Everyone always says I have lovely green eyes."
+      },
+      {
+        "word": "loving",
+        "from": "love",
+        "pos": "adjective",
+        "sentence": "I come from a loving family who have always supported me."
+      },
+      {
+        "word": "lovingly",
+        "from": "loving",
+        "pos": "adverb",
+        "sentence": "The bride and groom smiled lovingly at eachother."
+      },
+      {
+        "word": "loveliness",
+        "from": "lovely",
+        "pos": "noun",
+        "sentence": "I was shocked by the loveliness of the Italian countryside."
+      },
+      {
+        "word": "beloved",
+        "from": "love",
+        "pos": "adjective",
+        "sentence": "Take That are a beloved British rock band."
+      }
+    ]
+  },
+  {
+    "id": "just-family",
+    "level": "4",
+    "title": "Just Family",
+    "difficulty": "M",
+    "root": "just",
+    "derivatives": [
+      {
+        "word": "justice",
+        "from": "just",
+        "pos": "noun",
+        "sentence": "I hope the robbers will be found and justice is served!"
+      },
+      {
+        "word": "unjust",
+        "from": "just",
+        "pos": "adjective",
+        "sentence": "It's unjust that some people work twice as hard but earn half as much."
+      },
+      {
+        "word": "unjustly",
+        "from": "unjust",
+        "pos": "adverb",
+        "sentence": "She was unjustly blamed for the mistake, even though she wasn't even there."
+      },
+      {
+        "word": "adjust",
+        "from": "just",
+        "pos": "verb",
+        "sentence": "It took me a few weeks to adjust to the new time zone."
+      },
+      {
+        "word": "adjusted",
+        "from": "adjust",
+        "pos": "adjective",
+        "sentence": "After moving to Berlin, Tom quickly became a well-adjusted expat, cycling everywhere."
+      },
+      {
+        "word": "adjustment",
+        "from": "adjust",
+        "pos": "noun",
+        "sentence": "Moving abroad requires a lot of adjustment, from the language to the food."
+      },
+      {
+        "word": "justify",
+        "from": "just",
+        "pos": "verb",
+        "sentence": "How can you justify spending so much money on shoes?"
+      },
+      {
+        "word": "justified",
+        "from": "justify",
+        "pos": "past participle",
+        "sentence": "His anger was justified after being lied to twice."
+      },
+      {
+        "word": "justification",
+        "from": "justify",
+        "pos": "noun",
+        "sentence": "The company gave no justification for firing half its staff."
+      }
+    ]
+  },
+  {
+    "id": "class-family",
+    "level": "5",
+    "title": "Class Family",
+    "difficulty": "M",
+    "root": "class",
+    "derivatives": [
+      {
+        "word": "classic",
+        "from": "class",
+        "pos": "adjective",
+        "sentence": "This song is a classic; my grandparents danced to it too."
+      },
+      {
+        "word": "classical",
+        "from": "classic",
+        "pos": "adjective",
+        "sentence": "She plays classical music on the piano every evening."
+      },
+      {
+        "word": "classy",
+        "from": "class",
+        "pos": "adjective",
+        "sentence": "He always wears classy suits, even to casual dinners."
+      },
+      {
+        "word": "classify",
+        "from": "class",
+        "pos": "verb",
+        "sentence": "Scientists classify animals based on their characteristics."
+      },
+      {
+        "word": "classified",
+        "from": "classify",
+        "pos": "adjective",
+        "sentence": "The documents were classified, so no one outside the agency could read them."
+      },
+      {
+        "word": "classification",
+        "from": "classify",
+        "pos": "noun",
+        "sentence": "The classification of plants helped botanists organize thousands of species."
+      },
+      {
+        "word": "classroom",
+        "from": "class",
+        "pos": "noun",
+        "quality": "compound",
+        "sentence": "Our classroom has thirty desks and one very old projector."
+      },
+      {
+        "word": "classmate",
+        "from": "class",
+        "pos": "noun",
+        "quality": "compound",
+        "sentence": "My classmate helped me understand the homework."
+      }
+    ]
+  },
+  {
+    "id": "economy-family",
+    "level": "6",
+    "title": "Economy Family",
+    "difficulty": "M",
+    "root": "economy",
+    "derivatives": [
+      {
+        "word": "economise",
+        "from": "economy",
+        "pos": "verb",
+        "sentence": "We had to economise on food after losing our jobs."
+      },
+      {
+        "word": "economic",
+        "from": "economy",
+        "pos": "adjective",
+        "sentence": "The economic crisis left many families struggling to pay rent."
+      },
+      {
+        "word": "economical",
+        "from": "economic",
+        "pos": "adjective",
+        "sentence": "Buying in bulk is more economical than shopping every day."
+      },
+      {
+        "word": "economics",
+        "from": "economic",
+        "pos": "noun",
+        "sentence": "She's studying economics at university this year."
+      },
+      {
+        "word": "economist",
+        "from": "economy",
+        "pos": "noun",
+        "sentence": "The economist predicted a recession next year."
+      },
+      {
+        "word": "economically",
+        "from": "economical",
+        "pos": "adverb",
+        "sentence": "The company runs economically, cutting every unnecessary cost."
+      }
+    ]
+  },
+  {
+    "id": "compute-family",
+    "level": "7",
+    "title": "Compute Family",
+    "difficulty": "M",
+    "root": "compute",
+    "derivatives": [
+      {
+        "word": "computer",
+        "from": "compute",
+        "pos": "noun",
+        "sentence": "I bought a new computer because my old one kept crashing."
+      },
+      {
+        "word": "computerise",
+        "from": "computer",
+        "pos": "verb",
+        "sentence": "The hospital decided to computerise all its patient records."
+      },
+      {
+        "word": "computerised",
+        "from": "computerise",
+        "pos": "past participle",
+        "sentence": "Their entire filing system is now computerised."
+      },
+      {
+        "word": "computation",
+        "from": "compute",
+        "pos": "noun",
+        "sentence": "The computation took the supercomputer several hours to complete."
+      },
+      {
+        "word": "supercomputer",
+        "from": "computer",
+        "pos": "noun",
+        "quality": "compound",
+        "sentence": "Scientists used a supercomputer to model tomorrow's weather patterns."
+      },
+      {
+        "word": "computing",
+        "from": "compute",
+        "pos": "noun",
+        "sentence": "He works in cloud computing for a small tech startup."
+      }
+    ]
+  },
+  {
+    "id": "like-family",
+    "level": "8",
+    "title": "Like Family",
+    "difficulty": "M",
+    "root": "like",
+    "derivatives": [
+      {
+        "word": "likely",
+        "from": "like",
+        "pos": "adjective",
+        "sentence": "It's likely to rain tomorrow, so bring an umbrella."
+      },
+      {
+        "word": "unlikely",
+        "from": "likely",
+        "pos": "adjective",
+        "sentence": "It's unlikely that she'll come to the party; she's sick."
+      },
+      {
+        "word": "likeness",
+        "from": "like",
+        "pos": "noun",
+        "sentence": "There's a striking likeness between the twins."
+      },
+      {
+        "word": "dislike",
+        "from": "like",
+        "pos": "verb",
+        "sentence": "I really dislike waking up early on weekends."
+      },
+      {
+        "word": "disliked",
+        "from": "dislike",
+        "pos": "adjective",
+        "sentence": "He was the most disliked teacher at school."
+      },
+      {
+        "word": "alike",
+        "from": "like",
+        "pos": [
+          "adverb",
+          "adjective"
+        ],
+        "sentence": "The two sisters look so alike that people often confuse them."
+      }
+    ]
+  },
+  {
+    "id": "short-family",
+    "level": "9",
+    "title": "Short family",
+    "difficulty": "S",
+    "root": "short",
+    "derivatives": [
+      {
+        "word": "shorts",
+        "from": "short",
+        "pos": "noun",
+        "sentence": "It's so hot today, I'm wearing shorts and a t-shirt."
+      },
+      {
+        "word": "shorten",
+        "from": "short",
+        "pos": "verb",
+        "sentence": "Can you shorten this essay? It's way too long."
+      },
+      {
+        "word": "shortened",
+        "from": "shorten",
+        "pos": "past participle",
+        "sentence": "The meeting was shortened because the boss had another appointment."
+      },
+      {
+        "word": "shortening",
+        "from": "shorten",
+        "pos": "gerund",
+        "sentence": "The shortening of the school day made all the students happier."
+      },
+      {
+        "word": "shortly",
+        "from": "short",
+        "pos": "adverb",
+        "sentence": "The bus should arrive shortly, so let's wait here."
+      }
+    ]
+  },
+  {
+    "id": "photo-family",
+    "level": "10",
+    "title": "photo family",
+    "difficulty": "M",
+    "root": "photo",
+    "derivatives": [
+      {
+        "word": "photograph",
+        "from": "photo",
+        "pos": "noun",
+        "sentence": "She took a photograph of the sunset over the mountains."
+      },
+      {
+        "word": "photographer",
+        "from": "photograph",
+        "pos": "noun",
+        "sentence": "The wedding photographer captured every important moment."
+      },
+      {
+        "word": "photography",
+        "from": "photograph",
+        "pos": "noun",
+        "sentence": "Photography has been his passion since he got his first camera."
+      },
+      {
+        "word": "photographic",
+        "from": "photograph",
+        "pos": "adjective",
+        "sentence": "He has a photographic memory; he remembers everything he reads."
+      },
+      {
+        "word": "photosynthesis",
+        "from": "photo",
+        "pos": "noun",
+        "quality": "compound",
+        "sentence": "Plants use photosynthesis to convert sunlight into energy."
+      },
+      {
+        "word": "photoalbum",
+        "from": "photo",
+        "pos": "noun",
+        "quality": "compound",
+        "sentence": "My grandmother keeps a photoalbum full of pictures from the 1960s."
+      },
+      {
+        "word": "photogenic",
+        "from": "photo",
+        "pos": "adjective",
+        "quality": "compound",
+        "sentence": "She's so photogenic; every picture of her looks perfect."
+      },
+      {
+        "word": "photoshoot",
+        "from": "photo",
+        "pos": "noun",
+        "quality": "compound",
+        "sentence": "The model had a photoshoot on the beach at sunrise."
+      },
+      {
+        "word": "photoshop",
+        "from": "photo",
+        "pos": "noun",
+        "quality": "compound",
+        "sentence": "He used Photoshop to remove the background from the image."
+      },
+      {
+        "word": "photobooth",
+        "from": "photo",
+        "pos": "noun",
+        "quality": "compound",
+        "sentence": "We took silly pictures in the photobooth at the wedding."
+      }
+    ]
+  },
+  {
+    "id": "close-family",
+    "level": "11",
+    "title": "Close family",
+    "difficulty": "M",
+    "root": "close",
+    "derivatives": [
+      {
+        "word": "closely",
+        "from": "close",
+        "pos": "adverb",
+        "sentence": "The detective watched the suspect closely for any sign of nervousness."
+      },
+      {
+        "word": "closeness",
+        "from": "close",
+        "pos": "noun",
+        "sentence": "Years of living together gave the roommates a real sense of closeness."
+      },
+      {
+        "word": "close-knit",
+        "from": "close",
+        "pos": "adjective",
+        "quality": "compound",
+        "sentence": "Our village is very close-knit; everyone knows everyone else's business."
+      },
+      {
+        "word": "closeup",
+        "from": "close",
+        "pos": "adjective",
+        "quality": "compound",
+        "sentence": "The director wanted a closeup shot of the actress's face during the final scene."
+      },
+      {
+        "word": "disclose",
+        "from": "close",
+        "pos": "verb",
+        "sentence": "The company refused to disclose how much the CEO actually earns."
+      },
+      {
+        "word": "disclosed",
+        "from": "disclose",
+        "pos": "past participle",
+        "sentence": "The details of the deal were finally disclosed to the press yesterday."
+      },
+      {
+        "word": "disclosure",
+        "from": "disclose",
+        "pos": "noun",
+        "sentence": "The full disclosure of the scandal shocked the whole country."
+      },
+      {
+        "word": "undisclosed",
+        "from": "disclose",
+        "pos": "adjective",
+        "sentence": "The house was sold for an undisclosed sum, but rumours say it was millions."
+      }
+    ]
+  },
+  {
+    "id": "relate-family",
+    "level": "12",
+    "title": "Relate Family",
+    "difficulty": "M",
+    "root": "relate",
+    "derivatives": [
+      {
+        "word": "relation",
+        "from": "relate",
+        "pos": "noun",
+        "sentence": "There's a clear relation between how much you sleep and how well you focus."
+      },
+      {
+        "word": "related",
+        "from": "relate",
+        "pos": "adjective",
+        "sentence": "Are you two related, or is it just a coincidence that you look alike?"
+      },
+      {
+        "word": "relational",
+        "from": "relation",
+        "pos": "adjective",
+        "sentence": "The app uses a relational database to link customer orders to their accounts."
+      },
+      {
+        "word": "relations",
+        "from": "relation",
+        "pos": "noun",
+        "sentence": "The two countries have had tense relations ever since the border dispute."
+      },
+      {
+        "word": "relationship",
+        "from": "relation",
+        "pos": "noun",
+        "sentence": "They've been in a relationship for three years now."
+      },
+      {
+        "word": "unrelated",
+        "from": "related",
+        "pos": "adjective",
+        "sentence": "The two accidents happened on the same street but were completely unrelated."
+      },
+      {
+        "word": "correlate",
+        "from": "relate",
+        "pos": "verb",
+        "sentence": "Studies show that exercise and mood tend to correlate closely."
+      },
+      {
+        "word": "correlation",
+        "from": "correlate",
+        "pos": "noun",
+        "sentence": "Researchers found a strong correlation between screen time and poor sleep."
+      }
+    ]
+  },
+  {
+    "id": "real-family",
+    "level": "13",
+    "title": "Real family",
+    "difficulty": "M",
+    "root": "real",
+    "derivatives": [
+      {
+        "word": "reality",
+        "from": "real",
+        "pos": "noun",
+        "sentence": "Winning the lottery felt like a dream, but it slowly became her reality."
+      },
+      {
+        "word": "realist",
+        "from": "real",
+        "pos": "noun",
+        "sentence": "My brother is a realist; he never expects things to go perfectly."
+      },
+      {
+        "word": "realistic",
+        "from": "realist",
+        "pos": "adjective",
+        "sentence": "Let's set a realistic deadline instead of promising it by tomorrow."
+      },
+      {
+        "word": "realism",
+        "from": "real",
+        "pos": "noun",
+        "sentence": "The painting is famous for its incredible realism; it almost looks like a photo."
+      },
+      {
+        "word": "realise",
+        "from": "real",
+        "pos": "verb",
+        "sentence": "I didn't realise how late it was until my phone died."
+      },
+      {
+        "word": "realised",
+        "from": "realise",
+        "pos": "past participle",
+        "sentence": "It was only after the flight left that she realised she'd forgotten her passport."
+      },
+      {
+        "word": "unreal",
+        "from": "real",
+        "pos": "adjective",
+        "sentence": "The view from the top of the mountain was absolutely unreal."
+      },
+      {
+        "word": "unrealistic",
+        "from": "realistic",
+        "pos": "adjective",
+        "sentence": "Expecting to learn a language fluently in a month is pretty unrealistic."
+      },
+      {
+        "word": "really",
+        "from": "real",
+        "pos": "adverb",
+        "sentence": "I really appreciate you helping me move last weekend."
+      }
+    ]
+  },
+  {
+    "id": "joy-family",
+    "level": "14",
+    "title": "Joy family",
+    "difficulty": "L",
+    "root": "joy",
+    "derivatives": [
+      {
+        "word": "joyful",
+        "from": "joy",
+        "pos": "adjective",
+        "sentence": "The children's joyful laughter filled the whole park."
+      },
+      {
+        "word": "joyfully",
+        "from": "joyful",
+        "pos": "adverb",
+        "sentence": "She joyfully announced that she'd gotten the job."
+      },
+      {
+        "word": "joyous",
+        "from": "joy",
+        "pos": "adjective",
+        "sentence": "Their wedding was a joyous occasion, full of music and dancing."
+      },
+      {
+        "word": "joyousness",
+        "from": "joyous",
+        "pos": "noun",
+        "sentence": "There was a real sense of joyousness in the room after the team won."
+      },
+      {
+        "word": "enjoy",
+        "from": "joy",
+        "pos": "verb",
+        "sentence": "I really enjoy cooking on Sunday mornings."
+      },
+      {
+        "word": "enjoyable",
+        "from": "enjoy",
+        "pos": "adjective",
+        "sentence": "The trip to the coast was one of the most enjoyable weekends we've had."
+      },
+      {
+        "word": "enjoyment",
+        "from": "enjoy",
+        "pos": "noun",
+        "sentence": "Reading before bed is my main source of enjoyment these days."
+      },
+      {
+        "word": "enjoyer",
+        "from": "enjoy",
+        "pos": "noun",
+        "sentence": "He's a huge enjoyer of horror films, even the really bad ones."
+      },
+      {
+        "word": "enjoying",
+        "from": "enjoy",
+        "pos": "gerund",
+        "sentence": "Enjoying a quiet coffee alone is underrated."
+      },
+      {
+        "word": "killjoy",
+        "from": "joy",
+        "pos": "noun",
+        "quality": "compound",
+        "sentence": "Don't be such a killjoy; let them have fun tonight."
+      },
+      {
+        "word": "joyless",
+        "from": "joy",
+        "pos": "adjective",
+        "sentence": "After years at the same desk job, the work had become completely joyless."
+      }
+    ]
+  },
+  {
+    "id": "hard-family",
+    "level": "15",
+    "title": "Hard family",
+    "difficulty": "M",
+    "root": "hard",
+    "derivatives": [
+      {
+        "word": "hardly",
+        "from": "hard",
+        "pos": "adverb",
+        "sentence": "I hardly slept last night because of the noise outside."
+      },
+      {
+        "word": "hardness",
+        "from": "hard",
+        "pos": "noun",
+        "sentence": "Diamonds are famous for their extreme hardness."
+      },
+      {
+        "word": "harden",
+        "from": "hard",
+        "pos": "verb",
+        "sentence": "Leave the clay outside and it will harden within a day."
+      },
+      {
+        "word": "hardened",
+        "from": "harden",
+        "pos": "past participle",
+        "sentence": "After years in prison, he had become a hardened criminal."
+      },
+      {
+        "word": "hardship",
+        "from": "hard",
+        "pos": "noun",
+        "sentence": "The family went through real financial hardship after the factory closed."
+      },
+      {
+        "word": "hardworking",
+        "from": "hard",
+        "pos": "adjective",
+        "quality": "compound",
+        "sentence": "She's one of the most hardworking students in the class."
+      },
+      {
+        "word": "try-hard",
+        "from": "hard",
+        "pos": "adjective",
+        "quality": "compound",
+        "sentence": "He came across as a bit of a try-hard, always trying to impress the boss."
+      },
+      {
+        "word": "hard-earned",
+        "from": "hard",
+        "pos": "adjective",
+        "quality": "compound",
+        "sentence": "She finally spent her hard-earned savings on a trip to Japan."
+      },
+      {
+        "word": "hard-boiled",
+        "from": "hard",
+        "pos": "adjective",
+        "quality": "compound",
+        "sentence": "I always keep a few hard-boiled eggs in the fridge for a quick snack."
+      },
+      {
+        "word": "hardcore",
+        "from": "hard",
+        "pos": "adjective",
+        "quality": "compound",
+        "sentence": "He's a hardcore gamer; he plays for at least six hours a day."
+      }
+    ]
+  },
+  {
+    "id": "fast-family",
+    "level": "16",
+    "title": "Fast family",
+    "difficulty": "M",
+    "root": "fast",
+    "derivatives": [
+      {
+        "word": "fasten",
+        "from": "fast",
+        "pos": "verb",
+        "sentence": "Please fasten your seatbelt before the plane takes off."
+      },
+      {
+        "word": "fastfood",
+        "from": "fast",
+        "pos": "noun",
+        "quality": "compound",
+        "sentence": "We grabbed some fastfood on the way home because we were too tired to cook."
+      },
+      {
+        "word": "fast-forward",
+        "from": "fast",
+        "pos": "verb",
+        "quality": "compound",
+        "sentence": "Let's fast-forward through the boring parts of the movie."
+      },
+      {
+        "word": "fast-paced",
+        "from": "fast",
+        "pos": "adjective",
+        "quality": "compound",
+        "sentence": "The city has a fast-paced lifestyle that took me months to get used to."
+      },
+      {
+        "word": "fasting",
+        "from": "fast",
+        "pos": "gerund",
+        "sentence": "Fasting for religious reasons is common during this month."
+      },
+      {
+        "word": "unfasten",
+        "from": "fasten",
+        "pos": "verb",
+        "sentence": "You can unfasten your seatbelt now that the plane has landed."
+      }
+    ]
+  },
+  {
+    "id": "play-family",
+    "level": "17",
+    "title": "Play family",
+    "difficulty": "M",
+    "root": "play",
+    "derivatives": [
+      {
+        "word": "playing",
+        "from": "play",
+        "pos": "gerund",
+        "sentence": "Playing outside all afternoon left the kids exhausted by dinner."
+      },
+      {
+        "word": "playful",
+        "from": "play",
+        "pos": "adjective",
+        "sentence": "The puppy has such a playful personality; it never stops chasing its tail."
+      },
+      {
+        "word": "playfully",
+        "from": "playful",
+        "pos": "adverb",
+        "sentence": "She playfully splashed water at her brother during the swimming lesson."
+      },
+      {
+        "word": "playground",
+        "from": "play",
+        "pos": "noun",
+        "quality": "compound",
+        "sentence": "The kids ran straight to the playground as soon as school ended."
+      },
+      {
+        "word": "playwright",
+        "from": "play",
+        "pos": "noun",
+        "quality": "compound",
+        "sentence": "Shakespeare is probably the most famous playwright in English literature."
+      },
+      {
+        "word": "player",
+        "from": "play",
+        "pos": "noun",
+        "sentence": "The best player on the team scored twice in the final."
+      },
+      {
+        "word": "playoff",
+        "from": "play",
+        "pos": "noun",
+        "quality": "compound",
+        "sentence": "Our local team made it to the playoff for the first time in years."
+      },
+      {
+        "word": "replay",
+        "from": "play",
+        "pos": "verb",
+        "sentence": "Can you replay that last scene? I missed what he said."
+      },
+      {
+        "word": "replayable",
+        "from": "replay",
+        "pos": "adjective",
+        "sentence": "This game is really replayable because every ending changes based on your choices."
+      },
+      {
+        "word": "replayability",
+        "from": "replayable",
+        "pos": "noun",
+        "sentence": "Critics praised the game's replayability, since no two playthroughs feel the same."
+      }
+    ]
+  },
+  {
+    "id": "game-family",
+    "level": "18",
+    "title": "Game family",
+    "difficulty": "M",
+    "root": "game",
+    "derivatives": [
+      {
+        "word": "gamer",
+        "from": "game",
+        "pos": "noun",
+        "sentence": "My brother is a serious gamer; he streams every night after work."
+      },
+      {
+        "word": "gaming",
+        "from": "game",
+        "pos": "gerund",
+        "sentence": "Gaming has become one of the biggest entertainment industries in the world."
+      },
+      {
+        "word": "gameplay",
+        "from": "game",
+        "pos": "noun",
+        "quality": "compound",
+        "sentence": "The gameplay is fun, but the story feels a bit weak."
+      },
+      {
+        "word": "gamification",
+        "from": "gamify",
+        "pos": "noun",
+        "sentence": "Gamification of language lessons keeps students motivated with points and badges."
+      },
+      {
+        "word": "gamify",
+        "from": "game",
+        "pos": "verb",
+        "sentence": "We decided to gamify the training program by adding levels and rewards."
+      },
+      {
+        "word": "game-changer",
+        "from": "game",
+        "pos": "noun",
+        "quality": "compound",
+        "sentence": "That new feature was a real game-changer for how students practice speaking."
+      },
+      {
+        "word": "boardgame",
+        "from": "game",
+        "pos": "noun",
+        "quality": "compound",
+        "sentence": "We spent the whole rainy afternoon playing a boardgame with the family."
+      },
+      {
+        "word": "unplayable",
+        "from": "play",
+        "pos": "adjective",
+        "sentence": "The game shipped with so many bugs that it was almost unplayable at launch."
+      }
+    ]
+  },
+  {
+    "id": "muse-family",
+    "level": "19",
+    "title": "Muse family",
+    "difficulty": "M",
+    "root": "muse",
+    "derivatives": [
+      {
+        "word": "music",
+        "from": "muse",
+        "pos": "noun",
+        "sentence": "She listens to music every morning while getting ready for work."
+      },
+      {
+        "word": "musical",
+        "from": "music",
+        "pos": "adjective",
+        "sentence": "He's incredibly musical; he can play any instrument you hand him."
+      },
+      {
+        "word": "amuse",
+        "from": "muse",
+        "pos": "verb",
+        "sentence": "The clown's silly jokes managed to amuse even the grumpiest kids."
+      },
+      {
+        "word": "amusement",
+        "from": "amuse",
+        "pos": "noun",
+        "sentence": "To my amusement, the cat kept chasing its own shadow for ten minutes."
+      },
+      {
+        "word": "amusing",
+        "from": "amuse",
+        "pos": "adjective",
+        "sentence": "It's amusing how seriously he takes board game night."
+      },
+      {
+        "word": "musician",
+        "from": "music",
+        "pos": "noun",
+        "sentence": "Her uncle is a professional musician who tours with a jazz band."
+      }
+    ]
+  },
+  {
+    "id": "clue-family",
+    "level": "20",
+    "title": "Clue family",
+    "difficulty": "M",
+    "root": "clue",
+    "derivatives": [
+      {
+        "word": "clueless",
+        "from": "clue",
+        "pos": "adjective",
+        "sentence": "He was completely clueless about how to fix the leaking pipe."
+      },
+      {
+        "word": "cluelessness",
+        "from": "clueless",
+        "pos": "noun",
+        "sentence": "Her cluelessness about basic cooking became obvious the moment she burned the rice."
+      },
+      {
+        "word": "cluelessly",
+        "from": "clueless",
+        "pos": "adverb",
+        "sentence": "He wandered cluelessly around the airport, unable to find his gate."
+      },
+      {
+        "word": "clueful",
+        "from": "clue",
+        "pos": "adjective",
+        "sentence": "You need someone clueful about tax law to review this contract."
+      },
+      {
+        "word": "cluefulness",
+        "from": "clueful",
+        "pos": "noun",
+        "sentence": "Her cluefulness about the local market made the negotiation much easier."
+      },
+      {
+        "word": "clue-based",
+        "from": "clue",
+        "pos": "adjective",
+        "quality": "compound",
+        "sentence": "The escape room uses a clue-based system where each puzzle unlocks the next hint."
+      }
+    ]
+  },
+  {
+    "id": "bright-family",
+    "level": "21",
+    "title": "Bright family",
+    "difficulty": "S",
+    "root": "bright",
+    "derivatives": [
+      {
+        "word": "brightness",
+        "from": "bright",
+        "pos": "noun",
+        "sentence": "Can you turn down the brightness on your phone? It's hurting my eyes."
+      },
+      {
+        "word": "brighten",
+        "from": "bright",
+        "pos": "verb",
+        "sentence": "A fresh coat of yellow paint will brighten up the whole kitchen."
+      },
+      {
+        "word": "brightened",
+        "from": "brighten",
+        "pos": "past participle",
+        "sentence": "Her face brightened the moment she saw the surprise cake."
+      },
+      {
+        "word": "brightening",
+        "from": "brighten",
+        "pos": "gerund",
+        "sentence": "Brightening the room with some plants made a huge difference."
+      },
+      {
+        "word": "bright-eyed",
+        "from": "bright",
+        "pos": "adjective",
+        "quality": "compound",
+        "sentence": "The new interns walked in bright-eyed and eager on their first day."
+      }
+    ]
+  },
+  {
+    "id": "vis-family",
+    "level": "22",
+    "title": "Vis family",
+    "difficulty": "L",
+    "root": "vis",
+    "derivatives": [
+      {
+        "word": "visible",
+        "from": "vis",
+        "pos": "adjective",
+        "sentence": "The mountains were barely visible through the thick fog."
+      },
+      {
+        "word": "visibility",
+        "from": "visible",
+        "pos": "noun",
+        "sentence": "Visibility dropped to almost zero during the snowstorm."
+      },
+      {
+        "word": "visibly",
+        "from": "visible",
+        "pos": "adverb",
+        "sentence": "He was visibly annoyed when the flight got delayed again."
+      },
+      {
+        "word": "vision",
+        "from": "vis",
+        "pos": "noun",
+        "sentence": "My grandmother's vision has gotten worse, so she reads with a magnifying glass now."
+      },
+      {
+        "word": "visionary",
+        "from": "vision",
+        "pos": "adjective",
+        "sentence": "Steve Jobs was known as a visionary leader in the tech industry."
+      },
+      {
+        "word": "envision",
+        "from": "vision",
+        "pos": "verb",
+        "sentence": "It's hard to envision how this small startup will look in ten years."
+      },
+      {
+        "word": "envisioned",
+        "from": "envision",
+        "pos": "past participle",
+        "sentence": "The final app looked nothing like what the designer had originally envisioned."
+      },
+      {
+        "word": "revise",
+        "from": "vis",
+        "pos": "verb",
+        "sentence": "I need to revise this chapter before the exam next week."
+      },
+      {
+        "word": "revision",
+        "from": "revise",
+        "pos": "noun",
+        "sentence": "The essay went through three rounds of revision before it was ready."
+      },
+      {
+        "word": "invisible",
+        "from": "visible",
+        "pos": "adjective",
+        "sentence": "The wire was almost invisible against the dark background of the stage."
+      },
+      {
+        "word": "invisibility",
+        "from": "invisible",
+        "pos": "noun",
+        "sentence": "In the story, the ring gives its wearer the power of invisibility."
+      },
+      {
+        "word": "invisibly",
+        "from": "invisible",
+        "pos": "adverb",
+        "sentence": "The tracking chip was invisibly embedded inside the device's casing."
+      },
+      {
+        "word": "high-vis",
+        "from": "vis",
+        "pos": "noun",
+        "quality": "compound",
+        "sentence": "All the construction workers wore high-vis vests on the site."
+      }
+    ]
+  },
+  {
+    "id": "bio-family",
+    "level": "23",
+    "title": "Bio family",
+    "difficulty": "L",
+    "root": "bio",
+    "derivatives": [
+      {
+        "word": "biography",
+        "from": "bio",
+        "pos": "noun",
+        "quality": "compound",
+        "sentence": "I'm reading a biography of Marie Curie right now, and it's fascinating."
+      },
+      {
+        "word": "biologist",
+        "from": "biology",
+        "pos": "noun",
+        "sentence": "A marine biologist spent months studying the coral reef's decline."
+      },
+      {
+        "word": "biology",
+        "from": "bio",
+        "pos": "noun",
+        "quality": "compound",
+        "sentence": "We're studying cell structure in biology class this term."
+      },
+      {
+        "word": "biological",
+        "from": "biology",
+        "pos": "adjective",
+        "sentence": "She met her biological father for the first time when she turned thirty."
+      },
+      {
+        "word": "biochemistry",
+        "from": "bio",
+        "pos": "noun",
+        "quality": "compound",
+        "sentence": "He switched his major from biology to biochemistry after his first year."
+      },
+      {
+        "word": "biochemical",
+        "from": "biochemistry",
+        "pos": "adjective",
+        "sentence": "Stress triggers a whole set of biochemical reactions in the body."
+      },
+      {
+        "word": "biosphere",
+        "from": "bio",
+        "pos": "noun",
+        "quality": "compound",
+        "sentence": "Pollution is putting enormous pressure on the planet's biosphere."
+      },
+      {
+        "word": "biomass",
+        "from": "bio",
+        "pos": "noun",
+        "quality": "compound",
+        "sentence": "The power plant burns biomass, like wood chips, instead of coal."
+      },
+      {
+        "word": "biomaterial",
+        "from": "bio",
+        "pos": "noun",
+        "quality": "compound",
+        "sentence": "Researchers are testing a new biomaterial for use in artificial joints."
+      },
+      {
+        "word": "biohazard",
+        "from": "biography",
+        "pos": "noun",
+        "quality": "compound",
+        "sentence": "The lab door was marked with a biohazard sign warning of dangerous samples inside."
+      },
+      {
+        "word": "autobiography",
+        "from": "biography",
+        "pos": "noun",
+        "quality": "compound",
+        "sentence": "She's writing an autobiography about growing up in three different countries."
+      },
+      {
+        "word": "microbiology",
+        "from": "bio",
+        "pos": "noun",
+        "quality": "compound",
+        "sentence": "Microbiology taught us just how many bacteria live on a single doorknob."
+      },
+      {
+        "word": "microbiologist",
+        "from": "microbiology",
+        "pos": "noun",
+        "sentence": "A microbiologist analyzed the water sample for harmful bacteria."
+      },
+      {
+        "word": "antibiotic",
+        "from": "biotic",
+        "pos": "noun",
+        "quality": "compound",
+        "sentence": "The doctor prescribed an antibiotic to clear up the infection."
+      },
+      {
+        "word": "probiotic",
+        "from": "biotic",
+        "pos": "noun",
+        "quality": "compound",
+        "sentence": "She takes a probiotic supplement every morning for her digestion."
+      }
+    ]
+  },
+  {
+    "id": "geo-family",
+    "level": "24",
+    "title": "Geo family",
+    "difficulty": "L",
+    "root": "geo",
+    "derivatives": [
+      {
+        "word": "geography",
+        "from": "geo",
+        "pos": "noun",
+        "quality": "compound",
+        "sentence": "We had to memorize the geography of every European capital for the test."
+      },
+      {
+        "word": "geologist",
+        "from": "geology",
+        "pos": "noun",
+        "sentence": "A geologist examined the rock formations to date the canyon."
+      },
+      {
+        "word": "geology",
+        "from": "geo",
+        "pos": "noun",
+        "quality": "compound",
+        "sentence": "Geology explains why this region has so many earthquakes."
+      },
+      {
+        "word": "geological",
+        "from": "geology",
+        "pos": "adjective",
+        "sentence": "The canyon took millions of years to form through geological processes."
+      },
+      {
+        "word": "geometry",
+        "from": "geo",
+        "pos": "noun",
+        "quality": "compound",
+        "sentence": "I always struggled with geometry more than algebra in school."
+      },
+      {
+        "word": "geometrical",
+        "from": "geometry",
+        "pos": "adjective",
+        "sentence": "The building's design is full of sharp, geometrical shapes."
+      },
+      {
+        "word": "geomagnetic",
+        "from": "geo",
+        "pos": "adjective",
+        "quality": "compound",
+        "sentence": "A geomagnetic storm disrupted satellite signals across the region last week."
+      },
+      {
+        "word": "geomagnetism",
+        "from": "geomagnetic",
+        "pos": "noun",
+        "sentence": "Scientists study geomagnetism to understand how the Earth's core behaves."
+      },
+      {
+        "word": "geothermal",
+        "from": "geo",
+        "pos": "adjective",
+        "quality": "compound",
+        "sentence": "Iceland relies heavily on geothermal energy to heat homes."
+      },
+      {
+        "word": "geopolitics",
+        "from": "geopolitic",
+        "pos": "noun",
+        "quality": "compound",
+        "sentence": "The conflict has reshaped geopolitics in the entire region."
+      },
+      {
+        "word": "geopolitical",
+        "from": "geopolitic",
+        "pos": "adjective",
+        "sentence": "Rising oil prices are often tied to geopolitical tensions in the Middle East."
+      }
+    ]
+  },
+  {
+    "id": "mono-family",
+    "level": "25",
+    "title": "Mono family",
+    "difficulty": "L",
+    "root": "mono",
+    "derivatives": [
+      {
+        "word": "monologue",
+        "from": "mono",
+        "pos": "noun",
+        "quality": "compound",
+        "sentence": "The actor delivered a five-minute monologue without a single mistake."
+      },
+      {
+        "word": "monosphere",
+        "from": "mono",
+        "pos": "noun",
+        "quality": "compound",
+        "sentence": "The exhibit featured a glowing monosphere at the center of the room."
+      },
+      {
+        "word": "monospace",
+        "from": "mono",
+        "pos": "adjective",
+        "quality": "compound",
+        "sentence": "Programmers usually write code in a monospace font so every character lines up evenly."
+      },
+      {
+        "word": "monolith",
+        "from": "mono",
+        "pos": "noun",
+        "quality": "compound",
+        "sentence": "A mysterious monolith appeared in the desert overnight."
+      },
+      {
+        "word": "monolithic",
+        "from": "monolith",
+        "pos": "adjective",
+        "sentence": "The company's old software was one huge, monolithic system that was hard to update."
+      },
+      {
+        "word": "monopoly",
+        "from": "mono",
+        "pos": "noun",
+        "quality": "compound",
+        "sentence": "The company held a complete monopoly over the region's electricity supply."
+      },
+      {
+        "word": "monopolize",
+        "from": "monopoly",
+        "pos": "verb",
+        "sentence": "He tends to monopolize the conversation at every dinner party."
+      },
+      {
+        "word": "monotone",
+        "from": "mono",
+        "pos": "adjective",
+        "quality": "compound",
+        "sentence": "The lecturer's monotone voice made it almost impossible to stay awake."
+      },
+      {
+        "word": "monotonous",
+        "from": "monotony",
+        "pos": "adjective",
+        "sentence": "Working the night shift alone felt monotonous after a few weeks."
+      },
+      {
+        "word": "monochrome",
+        "from": "mono",
+        "pos": "adjective",
+        "quality": "compound",
+        "sentence": "The photographer prefers shooting in monochrome for a more dramatic effect."
+      },
+      {
+        "word": "monochromatic",
+        "from": "monochrome",
+        "pos": "adjective",
+        "sentence": "She decorated the apartment in a monochromatic gray color scheme."
+      }
+    ]
+  },
+  {
+    "id": "audi-family",
+    "level": "26",
+    "title": "Audi family",
+    "difficulty": "L",
+    "root": "audi",
+    "derivatives": [
+      {
+        "word": "audiobook",
+        "from": "audi",
+        "pos": "noun",
+        "quality": "compound",
+        "sentence": "I listen to an audiobook every time I go for a long run."
+      },
+      {
+        "word": "auditorium",
+        "from": "audi",
+        "pos": "noun",
+        "sentence": "The graduation ceremony was held in the school's main auditorium."
+      },
+      {
+        "word": "auditor",
+        "from": "audi",
+        "pos": "noun",
+        "sentence": "An external auditor checked the company's accounts for any errors."
+      },
+      {
+        "word": "audition",
+        "from": "audi",
+        "pos": "noun",
+        "sentence": "She was so nervous before her audition that she could barely speak."
+      },
+      {
+        "word": "audiofile",
+        "from": "audi",
+        "pos": "noun",
+        "quality": "compound",
+        "sentence": "He sent me an audiofile of the podcast episode before it was published."
+      },
+      {
+        "word": "audiocassette",
+        "from": "audi",
+        "pos": "noun",
+        "quality": "compound",
+        "sentence": "My dad still has a box of old audiocassette tapes from the 80s."
+      },
+      {
+        "word": "audiosystem",
+        "from": "audi",
+        "pos": "noun",
+        "quality": "compound",
+        "sentence": "The concert hall installed a brand-new audiosystem for better sound quality."
+      },
+      {
+        "word": "audirecorder",
+        "from": "audi",
+        "pos": "noun",
+        "quality": "compound",
+        "sentence": "She used a small audirecorder to capture the interview for her podcast."
+      },
+      {
+        "word": "audirecording",
+        "from": "audi",
+        "pos": "noun",
+        "quality": "compound",
+        "sentence": "The audirecording of the meeting will be shared with everyone afterward."
+      },
+      {
+        "word": "audiovisual",
+        "from": "audi",
+        "pos": "adjective",
+        "quality": "compound",
+        "sentence": "The classroom is equipped with modern audiovisual tools for presentations."
+      },
+      {
+        "word": "audible",
+        "from": "audi",
+        "pos": "adjective",
+        "sentence": "His sigh was barely audible over the noise of the traffic."
+      },
+      {
+        "word": "audibly",
+        "from": "audible",
+        "pos": "adverb",
+        "sentence": "She audibly gasped when she saw the final bill."
+      },
+      {
+        "word": "inaudible",
+        "from": "audible",
+        "pos": "adjective",
+        "sentence": "His mumbled apology was almost inaudible from the back of the room."
+      },
+      {
+        "word": "inaudibly",
+        "from": "inaudible",
+        "pos": "adverb",
+        "sentence": "He cursed inaudibly under his breath after missing the bus."
+      }
+    ]
+  },
+  {
+    "id": "tele-family",
+    "level": "27",
+    "title": "Tele family",
+    "difficulty": "L",
+    "root": "tele",
+    "derivatives": [
+      {
+        "word": "telephone",
+        "from": "tele",
+        "pos": "noun",
+        "quality": "compound",
+        "sentence": "Before smartphones, we had to write down numbers to use the telephone."
+      },
+      {
+        "word": "television",
+        "from": "tele",
+        "pos": "noun",
+        "quality": "compound",
+        "sentence": "We watched the entire final on television with the whole family."
+      },
+      {
+        "word": "teleport",
+        "from": "tele",
+        "pos": "noun",
+        "quality": "compound",
+        "sentence": "In the game, you can use a teleport to skip long distances instantly."
+      },
+      {
+        "word": "telescope",
+        "from": "tele",
+        "pos": "noun",
+        "quality": "compound",
+        "sentence": "We used a telescope to look at Saturn's rings from the backyard."
+      },
+      {
+        "word": "telemarketing",
+        "from": "tele",
+        "pos": "noun",
+        "quality": "compound",
+        "sentence": "He quit his telemarketing job after getting hung up on for the hundredth time."
+      },
+      {
+        "word": "telemarketer",
+        "from": "telemarketing",
+        "pos": "noun",
+        "sentence": "A telemarketer called during dinner trying to sell insurance."
+      },
+      {
+        "word": "teleprompter",
+        "from": "tele",
+        "pos": "noun",
+        "quality": "compound",
+        "sentence": "The news anchor read the script off a teleprompter without missing a beat."
+      },
+      {
+        "word": "telepathy",
+        "from": "tele",
+        "pos": "noun",
+        "quality": "compound",
+        "sentence": "The twins joke that they communicate through telepathy, they finish each other's sentences so often."
+      },
+      {
+        "word": "telepathic",
+        "from": "telepathy",
+        "pos": "adjective",
+        "sentence": "The character in the movie had telepathic powers and could read minds."
+      },
+      {
+        "word": "telegraph",
+        "from": "tele",
+        "pos": "noun",
+        "quality": "compound",
+        "sentence": "Before phones existed, people sent urgent news by telegraph."
+      },
+      {
+        "word": "telegram",
+        "from": "tele",
+        "pos": "noun",
+        "quality": "compound",
+        "sentence": "She received a telegram announcing her brother's safe return from the war."
+      },
+      {
+        "word": "telekinesis",
+        "from": "tele",
+        "pos": "noun",
+        "quality": "compound",
+        "sentence": "In the film, the villain uses telekinesis to move objects without touching them."
+      },
+      {
+        "word": "telekinetic",
+        "from": "telekinesis",
+        "pos": "adjective",
+        "sentence": "The comic book hero has telekinetic abilities that let her lift cars."
+      }
+    ]
+  },
+  {
+    "id": "inter-family",
+    "level": "28",
+    "title": "Inter family",
+    "difficulty": "L",
+    "root": "inter",
+    "derivatives": [
+      {
+        "word": "intermission",
+        "from": "inter",
+        "pos": "noun",
+        "quality": "compound",
+        "sentence": "During the intermission, the audience went outside to stretch their legs."
+      },
+      {
+        "word": "international",
+        "from": "inter",
+        "pos": "adjective",
+        "quality": "compound",
+        "sentence": "She works for an international company with offices in ten countries."
+      },
+      {
+        "word": "internet",
+        "from": "inter",
+        "pos": "noun",
+        "quality": "compound",
+        "sentence": "The internet went down, so I couldn't finish my homework."
+      },
+      {
+        "word": "interconnect",
+        "from": "inter",
+        "pos": "verb",
+        "quality": "compound",
+        "sentence": "The new highway will interconnect the two cities within an hour's drive."
+      },
+      {
+        "word": "interconnected",
+        "from": "interconnect",
+        "pos": "adjective",
+        "sentence": "Our economies are so interconnected that a crisis in one country affects many others."
+      },
+      {
+        "word": "interaction",
+        "from": "inter",
+        "pos": "noun",
+        "quality": "compound",
+        "sentence": "Good customer interaction is essential for building trust with clients."
+      },
+      {
+        "word": "interact",
+        "from": "inter",
+        "pos": "verb",
+        "quality": "compound",
+        "sentence": "Children learn language faster when they interact with native speakers."
+      },
+      {
+        "word": "interactive",
+        "from": "interact",
+        "pos": "adjective",
+        "sentence": "The museum has an interactive exhibit where visitors can touch the displays."
+      },
+      {
+        "word": "intersectional",
+        "from": "inter",
+        "pos": "adjective",
+        "quality": "compound",
+        "sentence": "The researcher took an intersectional approach, looking at how race and class overlap."
+      },
+      {
+        "word": "intervention",
+        "from": "inter",
+        "pos": "noun",
+        "quality": "compound",
+        "sentence": "Doctors decided that surgical intervention was necessary to save his leg."
+      },
+      {
+        "word": "interview",
+        "from": "inter",
+        "pos": "noun",
+        "quality": "compound",
+        "sentence": "She was so nervous before the job interview that she couldn't eat breakfast."
+      },
+      {
+        "word": "interpret",
+        "from": "inter",
+        "pos": "verb",
+        "quality": "compound",
+        "sentence": "It's hard to interpret his silence; he might be angry or just tired."
+      },
+      {
+        "word": "interpreter",
+        "from": "interpret",
+        "pos": "noun",
+        "sentence": "The diplomat relied on an interpreter to translate the negotiations."
+      }
+    ]
+  },
+  {
+    "id": "work-family",
+    "level": "29",
+    "title": "Work Family",
+    "difficulty": "S",
+    "root": "work",
+    "derivatives": [
+      {
+        "word": "worker",
+        "from": "work",
+        "pos": "noun",
+        "sentence": "The factory worker had been on the assembly line for over twenty years."
+      },
+      {
+        "word": "working",
+        "from": "work",
+        "pos": "verb",
+        "sentence": "She has been working on this project since early morning."
+      },
+      {
+        "word": "workplace",
+        "from": "work",
+        "pos": "noun",
+        "sentence": "The company introduced new rules to make the workplace safer."
+      },
+      {
+        "word": "homework",
+        "from": "work",
+        "pos": "noun",
+        "quality": "compound",
+        "sentence": "I still have to finish my math homework before dinner."
+      },
+      {
+        "word": "workbook",
+        "from": "work",
+        "pos": "noun",
+        "quality": "compound",
+        "sentence": "Each student was given a workbook to practice the new grammar."
+      }
+    ]
+  },
+  {
+    "id": "clean-family",
+    "level": "30",
+    "title": "Clean Family",
+    "difficulty": "S",
+    "root": "clean",
+    "derivatives": [
+      {
+        "word": "cleaner",
+        "from": "clean",
+        "pos": [
+          "noun",
+          "adjective"
+        ],
+        "sentence": "The office hired a new cleaner to tidy the building every evening."
+      },
+      {
+        "word": "cleaning",
+        "from": "clean",
+        "pos": "noun",
+        "sentence": "Spring cleaning always takes us the whole weekend."
+      },
+      {
+        "word": "cleanly",
+        "from": "clean",
+        "pos": "adverb",
+        "sentence": "The surgeon cut cleanly through the tissue without damaging anything else."
+      },
+      {
+        "word": "unclean",
+        "from": "clean",
+        "pos": "adjective",
+        "sentence": "The water from the old well was unclean and unsafe to drink."
+      },
+      {
+        "word": "cleanup",
+        "from": "clean",
+        "pos": "noun",
+        "quality": "compound",
+        "sentence": "Volunteers organized a beach cleanup after the storm washed up trash."
+      }
+    ]
+  },
+  {
+    "id": "cook-family",
+    "level": "31",
+    "title": "Cook Family",
+    "difficulty": "S",
+    "root": "cook",
+    "derivatives": [
+      {
+        "word": "cooker",
+        "from": "cook",
+        "pos": "noun",
+        "sentence": "She bought a slow cooker to make stew while she's at work."
+      },
+      {
+        "word": "cooking",
+        "from": "cook",
+        "pos": "noun",
+        "sentence": "Cooking is one of my favorite ways to relax after a long day."
+      },
+      {
+        "word": "cookbook",
+        "from": "cook",
+        "pos": "noun",
+        "quality": "compound",
+        "sentence": "My grandmother left me a cookbook full of handwritten family recipes."
+      },
+      {
+        "word": "cookery",
+        "from": "cook",
+        "pos": "noun",
+        "sentence": "He enrolled in a cookery class to learn how to make French pastries."
+      },
+      {
+        "word": "undercooked",
+        "from": "cook",
+        "pos": "adjective",
+        "sentence": "The chicken was undercooked, so we sent it back to the kitchen."
+      }
+    ]
+  },
+  {
+    "id": "read-family",
+    "level": "32",
+    "title": "Read Family",
+    "difficulty": "S",
+    "root": "read",
+    "derivatives": [
+      {
+        "word": "reader",
+        "from": "read",
+        "pos": "noun",
+        "sentence": "My daughter is a fast reader; she finishes a novel in a single day."
+      },
+      {
+        "word": "reading",
+        "from": "read",
+        "pos": "noun",
+        "sentence": "Reading before bed helps me fall asleep faster."
+      },
+      {
+        "word": "readable",
+        "from": "read",
+        "pos": "adjective",
+        "sentence": "The instructions were written in simple, readable English."
+      },
+      {
+        "word": "reread",
+        "from": "read",
+        "pos": "verb",
+        "sentence": "I had to reread the paragraph three times before I understood it."
+      },
+      {
+        "word": "reading-room",
+        "from": "read",
+        "pos": "noun",
+        "quality": "compound",
+        "sentence": "Students studying for exams usually gather in the library's reading-room."
+      }
+    ]
+  },
+  {
+    "id": "write-family",
+    "level": "33",
+    "title": "Write Family",
+    "difficulty": "S",
+    "root": "write",
+    "derivatives": [
+      {
+        "word": "writer",
+        "from": "write",
+        "pos": "noun",
+        "sentence": "She's been a freelance writer for over ten years now."
+      },
+      {
+        "word": "writing",
+        "from": "write",
+        "pos": "noun",
+        "sentence": "His writing has really improved since he started keeping a journal."
+      },
+      {
+        "word": "rewrite",
+        "from": "write",
+        "pos": "verb",
+        "sentence": "The editor asked me to rewrite the whole introduction."
+      },
+      {
+        "word": "handwriting",
+        "from": "write",
+        "pos": "noun",
+        "quality": "compound",
+        "sentence": "My grandfather's handwriting is so neat that it almost looks printed."
+      },
+      {
+        "word": "written",
+        "from": "write",
+        "pos": "adjective",
+        "sentence": "Please submit a written apology to the teacher by Friday."
+      }
+    ]
+  },
+  {
+    "id": "friend-family",
+    "level": "34",
+    "title": "Friend Family",
+    "difficulty": "S",
+    "root": "friend",
+    "derivatives": [
+      {
+        "word": "friendly",
+        "from": "friend",
+        "pos": "adjective",
+        "sentence": "The new neighbor seems really friendly; she waved and introduced herself right away."
+      },
+      {
+        "word": "friendship",
+        "from": "friend",
+        "pos": "noun",
+        "sentence": "Their friendship has lasted since primary school."
+      },
+      {
+        "word": "unfriendly",
+        "from": "friendly",
+        "pos": "adjective",
+        "sentence": "The waiter was surprisingly unfriendly, even though the restaurant was empty."
+      },
+      {
+        "word": "boyfriend",
+        "from": "friend",
+        "pos": "noun",
+        "quality": "compound",
+        "sentence": "She introduced her boyfriend to her parents for the first time last weekend."
+      },
+      {
+        "word": "girlfriend",
+        "from": "friend",
+        "pos": "noun",
+        "quality": "compound",
+        "sentence": "He's been dating his girlfriend for almost two years now."
+      }
+    ]
+  },
+  {
+    "id": "home-family",
+    "level": "35",
+    "title": "Home Family",
+    "difficulty": "S",
+    "root": "home",
+    "derivatives": [
+      {
+        "word": "homeless",
+        "from": "home",
+        "pos": "adjective",
+        "sentence": "The city opened a new shelter to help homeless families find housing."
+      },
+      {
+        "word": "homely",
+        "from": "home",
+        "pos": "adjective",
+        "sentence": "The small cafe had a homely feel, with soft chairs and warm lighting."
+      },
+      {
+        "word": "homework",
+        "from": "home",
+        "pos": "noun",
+        "quality": "compound",
+        "sentence": "I still have three pages of homework to finish before tomorrow."
+      },
+      {
+        "word": "hometown",
+        "from": "home",
+        "pos": "noun",
+        "quality": "compound",
+        "sentence": "He moved back to his hometown after living abroad for a decade."
+      },
+      {
+        "word": "home-made",
+        "from": "home",
+        "pos": "adjective",
+        "quality": "compound",
+        "sentence": "She brought home-made cookies to the office party."
+      }
+    ]
+  },
+  {
+    "id": "week-family",
+    "level": "36",
+    "title": "Week Family",
+    "difficulty": "S",
+    "root": "week",
+    "derivatives": [
+      {
+        "word": "weekly",
+        "from": "week",
+        "pos": [
+          "adjective",
+          "adverb"
+        ],
+        "sentence": "We have a weekly meeting every Monday morning to plan the week."
+      },
+      {
+        "word": "weekend",
+        "from": "week",
+        "pos": "noun",
+        "quality": "compound",
+        "sentence": "We're heading to the coast this weekend to relax."
+      },
+      {
+        "word": "weekday",
+        "from": "week",
+        "pos": "noun",
+        "quality": "compound",
+        "sentence": "The pool is much quieter on a weekday than on Saturday."
+      },
+      {
+        "word": "weeklong",
+        "from": "week",
+        "pos": "adjective",
+        "quality": "compound",
+        "sentence": "The company organized a weeklong training course for new employees."
+      },
+      {
+        "word": "workweek",
+        "from": "week",
+        "pos": "noun",
+        "quality": "compound",
+        "sentence": "A standard workweek here is 40 hours, spread over five days."
+      }
+    ]
+  },
+  {
+    "id": "day-family",
+    "level": "37",
+    "title": "Day Family",
+    "difficulty": "S",
+    "root": "day",
+    "derivatives": [
+      {
+        "word": "daily",
+        "from": "day",
+        "pos": [
+          "adjective",
+          "adverb"
+        ],
+        "sentence": "She goes for a daily walk around the park, rain or shine."
+      },
+      {
+        "word": "daytime",
+        "from": "day",
+        "pos": "noun",
+        "quality": "compound",
+        "sentence": "The city feels completely different at daytime compared to at night."
+      },
+      {
+        "word": "daydream",
+        "from": "day",
+        "pos": [
+          "noun",
+          "verb"
+        ],
+        "quality": "compound",
+        "sentence": "He tends to daydream about traveling whenever the lecture gets boring."
+      },
+      {
+        "word": "birthday",
+        "from": "day",
+        "pos": "noun",
+        "quality": "compound",
+        "sentence": "We're throwing her a surprise party for her birthday next week."
+      },
+      {
+        "word": "day-long",
+        "from": "day",
+        "pos": "adjective",
+        "quality": "compound",
+        "sentence": "The hike turned into a day-long adventure through the forest."
+      }
+    ]
+  },
+  {
+    "id": "colour-family",
+    "level": "38",
+    "title": "Colour Family",
+    "difficulty": "M",
+    "root": "colour",
+    "derivatives": [
+      {
+        "word": "colourful",
+        "from": "colour",
+        "pos": "adjective",
+        "sentence": "The market was full of colourful fruit and handmade fabrics."
+      },
+      {
+        "word": "colourfully",
+        "from": "colourful",
+        "pos": "adverb",
+        "sentence": "The children's book illustrations were drawn colourfully to catch young readers' attention."
+      },
+      {
+        "word": "colourless",
+        "from": "colour",
+        "pos": "adjective",
+        "sentence": "The gas leaking from the pipe was colourless and almost impossible to detect."
+      },
+      {
+        "word": "recolour",
+        "from": "colour",
+        "pos": "verb",
+        "sentence": "I decided to recolour my hair back to its natural shade."
+      },
+      {
+        "word": "colouring",
+        "from": "colour",
+        "pos": "noun",
+        "sentence": "My niece loves colouring in her new picture book."
+      },
+      {
+        "word": "discoloured",
+        "from": "colour",
+        "pos": "adjective",
+        "sentence": "The old photograph was badly discoloured after decades in the attic."
+      }
+    ]
+  },
+  {
+    "id": "move-family",
+    "level": "39",
+    "title": "Move Family",
+    "difficulty": "M",
+    "root": "move",
+    "derivatives": [
+      {
+        "word": "movement",
+        "from": "move",
+        "pos": "noun",
+        "sentence": "The environmental movement has grown a lot in the last decade."
+      },
+      {
+        "word": "moving",
+        "from": "move",
+        "pos": [
+          "adjective",
+          "noun"
+        ],
+        "sentence": "The documentary about the refugees was incredibly moving."
+      },
+      {
+        "word": "mover",
+        "from": "move",
+        "pos": "noun",
+        "sentence": "We hired a mover to help carry the sofa up three flights of stairs."
+      },
+      {
+        "word": "removable",
+        "from": "move",
+        "pos": "adjective",
+        "sentence": "The laptop battery is removable, so you can swap it out easily."
+      },
+      {
+        "word": "remove",
+        "from": "move",
+        "pos": "verb",
+        "sentence": "Please remove your shoes before entering the house."
+      },
+      {
+        "word": "removed",
+        "from": "remove",
+        "pos": "adjective",
+        "sentence": "He felt removed from his old friends after moving to a new city."
+      }
+    ]
+  },
+  {
+    "id": "teach-family",
+    "level": "40",
+    "title": "Teach Family",
+    "difficulty": "M",
+    "root": "teach",
+    "derivatives": [
+      {
+        "word": "teacher",
+        "from": "teach",
+        "pos": "noun",
+        "sentence": "My English teacher always encouraged us to read outside class."
+      },
+      {
+        "word": "teaching",
+        "from": "teach",
+        "pos": [
+          "noun",
+          "adjective"
+        ],
+        "sentence": "She's been teaching at the same school for fifteen years."
+      },
+      {
+        "word": "taught",
+        "from": "teach",
+        "pos": "adjective",
+        "sentence": "He was a well-taught student who could explain any topic clearly."
+      },
+      {
+        "word": "self-taught",
+        "from": "teach",
+        "pos": "adjective",
+        "quality": "compound",
+        "sentence": "She's a self-taught programmer who never took a single coding class."
+      },
+      {
+        "word": "reteach",
+        "from": "teach",
+        "pos": "verb",
+        "sentence": "The professor had to reteach the entire lesson after most students failed the quiz."
+      },
+      {
+        "word": "teachable",
+        "from": "teach",
+        "pos": "adjective",
+        "sentence": "Empathy might seem like a natural trait, but it's actually teachable."
+      }
+    ]
+  },
+  {
+    "id": "build-family",
+    "level": "41",
+    "title": "Build Family",
+    "difficulty": "M",
+    "root": "build",
+    "derivatives": [
+      {
+        "word": "builder",
+        "from": "build",
+        "pos": "noun",
+        "sentence": "We hired a local builder to add an extra room to the house."
+      },
+      {
+        "word": "building",
+        "from": "build",
+        "pos": [
+          "noun",
+          "adjective"
+        ],
+        "sentence": "The old building on the corner is being turned into apartments."
+      },
+      {
+        "word": "rebuild",
+        "from": "build",
+        "pos": "verb",
+        "sentence": "The town had to rebuild the bridge after the flood destroyed it."
+      },
+      {
+        "word": "rebuilt",
+        "from": "rebuild",
+        "pos": "adjective",
+        "sentence": "The rebuilt library looks even better than the original."
+      },
+      {
+        "word": "build-up",
+        "from": "build",
+        "pos": "noun",
+        "quality": "compound",
+        "sentence": "There was a huge build-up of traffic on the highway after the accident."
+      },
+      {
+        "word": "well-built",
+        "from": "build",
+        "pos": "adjective",
+        "quality": "compound",
+        "sentence": "The house is well-built and has survived two major storms without any damage."
+      }
+    ]
+  },
+  {
+    "id": "change-family",
+    "level": "42",
+    "title": "Change Family",
+    "difficulty": "M",
+    "root": "change",
+    "derivatives": [
+      {
+        "word": "changeable",
+        "from": "change",
+        "pos": "adjective",
+        "sentence": "The weather here is so changeable that you need an umbrella even on sunny days."
+      },
+      {
+        "word": "changing",
+        "from": "change",
+        "pos": [
+          "adjective",
+          "noun"
+        ],
+        "sentence": "The industry is changing so fast that last year's skills already feel outdated."
+      },
+      {
+        "word": "unchanged",
+        "from": "change",
+        "pos": "adjective",
+        "sentence": "Despite all the renovations, the old church's facade remained unchanged."
+      },
+      {
+        "word": "exchange",
+        "from": "change",
+        "pos": [
+          "verb",
+          "noun"
+        ],
+        "sentence": "We decided to exchange gifts before the holidays instead of on the day itself."
+      },
+      {
+        "word": "exchanged",
+        "from": "exchange",
+        "pos": "adjective",
+        "sentence": "The exchanged rings were engraved with both of their names."
+      },
+      {
+        "word": "changeover",
+        "from": "change",
+        "pos": "noun",
+        "quality": "compound",
+        "sentence": "The changeover from paper tickets to digital ones confused a lot of regular passengers."
+      }
+    ]
+  },
+  {
+    "id": "act-family",
+    "level": "43",
+    "title": "Act Family",
+    "difficulty": "M",
+    "root": "act",
+    "derivatives": [
+      {
+        "word": "action",
+        "from": "act",
+        "pos": "noun",
+        "sentence": "The government finally took action after months of protests."
+      },
+      {
+        "word": "active",
+        "from": "act",
+        "pos": "adjective",
+        "sentence": "My grandfather is still very active; he goes swimming every morning."
+      },
+      {
+        "word": "actively",
+        "from": "active",
+        "pos": "adverb",
+        "sentence": "She's actively looking for a new job after being laid off."
+      },
+      {
+        "word": "activity",
+        "from": "active",
+        "pos": "noun",
+        "sentence": "The summer camp offers a different activity every single day."
+      },
+      {
+        "word": "actor",
+        "from": "act",
+        "pos": "noun",
+        "sentence": "The actor spent months preparing for his role by learning to fence."
+      },
+      {
+        "word": "react",
+        "from": "act",
+        "pos": "verb",
+        "sentence": "I wasn't sure how she'd react when I told her the news."
+      },
+      {
+        "word": "reaction",
+        "from": "react",
+        "pos": "noun",
+        "sentence": "His reaction to the surprise party was priceless; he actually jumped."
+      }
+    ]
+  },
+  {
+    "id": "connect-family",
+    "level": "44",
+    "title": "Connect Family",
+    "difficulty": "M",
+    "root": "connect",
+    "derivatives": [
+      {
+        "word": "connected",
+        "from": "connect",
+        "pos": "adjective",
+        "sentence": "Make sure your laptop is connected to the Wi-Fi before the call starts."
+      },
+      {
+        "word": "connection",
+        "from": "connect",
+        "pos": "noun",
+        "sentence": "I lost my internet connection right in the middle of the meeting."
+      },
+      {
+        "word": "connector",
+        "from": "connect",
+        "pos": "noun",
+        "sentence": "You'll need a different connector to plug this old cable into a new laptop."
+      },
+      {
+        "word": "disconnect",
+        "from": "connect",
+        "pos": "verb",
+        "sentence": "Please disconnect the charger before you unplug the whole power strip."
+      },
+      {
+        "word": "disconnected",
+        "from": "disconnect",
+        "pos": "adjective",
+        "sentence": "The call got disconnected right as she was explaining the important part."
+      },
+      {
+        "word": "interconnected",
+        "from": "connect",
+        "pos": "adjective",
+        "sentence": "Modern economies are so interconnected that a crisis in one country affects them all."
+      }
+    ]
+  },
+  {
+    "id": "press-family",
+    "level": "45",
+    "title": "Press Family",
+    "difficulty": "M",
+    "root": "press",
+    "derivatives": [
+      {
+        "word": "pressure",
+        "from": "press",
+        "pos": "noun",
+        "sentence": "The manager put a lot of pressure on the team to finish the project early."
+      },
+      {
+        "word": "pressed",
+        "from": "press",
+        "pos": "adjective",
+        "sentence": "Feeling pressed for time, she skipped lunch and went straight back to work."
+      },
+      {
+        "word": "pressing",
+        "from": "press",
+        "pos": "adjective",
+        "sentence": "We have a pressing issue to deal with before the meeting starts."
+      },
+      {
+        "word": "impress",
+        "from": "press",
+        "pos": "verb",
+        "sentence": "He wore his best suit to impress the interviewers."
+      },
+      {
+        "word": "impressive",
+        "from": "impress",
+        "pos": "adjective",
+        "sentence": "Her presentation was so impressive that the whole room applauded."
+      },
+      {
+        "word": "impression",
+        "from": "impress",
+        "pos": "noun",
+        "sentence": "You only get one chance to make a good first impression."
+      }
+    ]
+  },
+  {
+    "id": "form-family",
+    "level": "46",
+    "title": "Form Family",
+    "difficulty": "M",
+    "root": "form",
+    "derivatives": [
+      {
+        "word": "formal",
+        "from": "form",
+        "pos": "adjective",
+        "sentence": "You need to wear something formal to the awards dinner."
+      },
+      {
+        "word": "formally",
+        "from": "formal",
+        "pos": "adverb",
+        "sentence": "The new manager was formally introduced to the team on Monday."
+      },
+      {
+        "word": "inform",
+        "from": "form",
+        "pos": "verb",
+        "sentence": "Please inform me as soon as the tickets go on sale."
+      },
+      {
+        "word": "information",
+        "from": "inform",
+        "pos": "noun",
+        "sentence": "The website didn't have enough information about opening hours."
+      },
+      {
+        "word": "informal",
+        "from": "formal",
+        "pos": "adjective",
+        "sentence": "It's a pretty informal office; most people just wear jeans."
+      },
+      {
+        "word": "reform",
+        "from": "form",
+        "pos": [
+          "verb",
+          "noun"
+        ],
+        "sentence": "The government promised to reform the education system this year."
+      },
+      {
+        "word": "formation",
+        "from": "form",
+        "pos": "noun",
+        "sentence": "The birds flew south in a perfect V formation."
+      },
+      {
+        "word": "transform",
+        "from": "form",
+        "pos": "verb",
+        "sentence": "A fresh coat of paint can transform an old, tired room."
+      },
+      {
+        "word": "transformation",
+        "from": "transform",
+        "pos": "noun",
+        "sentence": "The company went through a huge transformation after the merger."
+      }
+    ]
+  },
+  {
+    "id": "flip-family",
+    "level": "47",
+    "title": "Flip Family",
+    "difficulty": "S",
+    "root": "flip",
+    "derivatives": [
+      {
+        "word": "flipped",
+        "from": "flip",
+        "pos": "adjective",
+        "sentence": "The flipped car lay upside down on the side of the road."
+      },
+      {
+        "word": "flipping",
+        "from": "flip",
+        "pos": "noun",
+        "sentence": "The gymnast practiced flipping for hours before the competition."
+      },
+      {
+        "word": "flipper",
+        "from": "flip",
+        "pos": "noun",
+        "sentence": "The seal used its flipper to push itself through the water."
+      },
+      {
+        "word": "flip-flop",
+        "from": "flip",
+        "pos": "noun",
+        "quality": "compound",
+        "sentence": "A broken flip-flop made her walk barefoot across the hot sand."
+      },
+      {
+        "word": "flipside",
+        "from": "flip",
+        "pos": "noun",
+        "quality": "compound",
+        "sentence": "The job pays well, but on the flipside, the hours are exhausting."
+      }
+    ]
+  },
+  {
+    "id": "dress-family",
+    "level": "48",
+    "title": "Dress Family",
+    "difficulty": "M",
+    "root": "dress",
+    "derivatives": [
+      {
+        "word": "dressed",
+        "from": "dress",
+        "pos": "adjective",
+        "sentence": "She was already dressed and ready to leave when the taxi arrived."
+      },
+      {
+        "word": "dressing",
+        "from": "dress",
+        "pos": "noun",
+        "sentence": "He poured a spoonful of dressing over his salad."
+      },
+      {
+        "word": "undress",
+        "from": "dress",
+        "pos": "verb",
+        "sentence": "The doctor asked the patient to undress before the examination."
+      },
+      {
+        "word": "undressed",
+        "from": "undress",
+        "pos": "adjective",
+        "sentence": "The children ran through the sprinkler half undressed, laughing loudly."
+      },
+      {
+        "word": "dress-up",
+        "from": "dress",
+        "pos": "noun",
+        "quality": "compound",
+        "sentence": "The kids love playing dress-up with their grandmother's old costumes."
+      },
+      {
+        "word": "well-dressed",
+        "from": "dress",
+        "pos": "adjective",
+        "quality": "compound",
+        "sentence": "The well-dressed man at the front desk greeted every guest with a smile."
+      }
+    ]
+  },
+  {
+    "id": "zoo-family",
+    "level": "49",
+    "title": "Zoo Family",
+    "difficulty": "S",
+    "root": "zoo",
+    "derivatives": [
+      {
+        "word": "zookeeper",
+        "from": "zoo",
+        "pos": "noun",
+        "quality": "compound",
+        "sentence": "The zookeeper fed the lions fresh meat every afternoon."
+      },
+      {
+        "word": "zoology",
+        "from": "zoo",
+        "pos": "noun",
+        "sentence": "She is studying zoology at university because she loves animals."
+      },
+      {
+        "word": "zoological",
+        "from": "zoology",
+        "pos": "adjective",
+        "sentence": "The city built a new zoological park with rare species from Africa."
+      },
+      {
+        "word": "zoologist",
+        "from": "zoology",
+        "pos": "noun",
+        "sentence": "The zoologist spent months in the jungle observing gorilla behavior."
+      },
+      {
+        "word": "zoo-born",
+        "from": "zoo",
+        "pos": "adjective",
+        "quality": "compound",
+        "sentence": "The zoo-born tiger cub had never seen the wild but adapted quickly to its enclosure."
+      }
+    ]
+  },
+  {
+    "id": "sign-family",
+    "level": "50",
+    "title": "Sign Family",
+    "difficulty": "M",
+    "root": "sign",
+    "derivatives": [
+      {
+        "word": "signature",
+        "from": "sign",
+        "pos": "noun",
+        "sentence": "Could you put your signature at the bottom of the contract?"
+      },
+      {
+        "word": "significant",
+        "from": "sign",
+        "pos": "adjective",
+        "sentence": "There's been a significant improvement in her test scores this term."
+      },
+      {
+        "word": "significance",
+        "from": "significant",
+        "pos": "noun",
+        "sentence": "Historians still debate the significance of that treaty."
+      },
+      {
+        "word": "design",
+        "from": "sign",
+        "pos": [
+          "verb",
+          "noun"
+        ],
+        "sentence": "She was hired to design the new logo for the cafe."
+      },
+      {
+        "word": "designer",
+        "from": "design",
+        "pos": "noun",
+        "sentence": "The designer showed us three different layouts to choose from."
+      },
+      {
+        "word": "assign",
+        "from": "sign",
+        "pos": "verb",
+        "sentence": "The teacher will assign homework at the end of every lesson."
+      },
+      {
+        "word": "assignment",
+        "from": "assign",
+        "pos": "noun",
+        "sentence": "I still haven't finished my history assignment for tomorrow."
+      },
+      {
+        "word": "resign",
+        "from": "sign",
+        "pos": "verb",
+        "sentence": "He decided to resign from his job after fifteen years."
+      },
+      {
+        "word": "signal",
+        "from": "sign",
+        "pos": "noun",
+        "sentence": "The train stopped because of a red signal further down the track."
+      }
+    ]
+  },
+  {
+    "id": "fear-family",
+    "level": "51",
+    "title": "Fear Family",
+    "difficulty": "S",
+    "root": "fear",
+    "derivatives": [
+      {
+        "word": "fearful",
+        "from": "fear",
+        "pos": "adjective",
+        "sentence": "She was fearful of flying, so we took the train instead."
+      },
+      {
+        "word": "fearfully",
+        "from": "fearful",
+        "pos": "adverb",
+        "sentence": "The dog looked at the vet fearfully and refused to move."
+      },
+      {
+        "word": "fearless",
+        "from": "fear",
+        "pos": "adjective",
+        "sentence": "The firefighter ran into the burning building, completely fearless."
+      },
+      {
+        "word": "fearlessly",
+        "from": "fearless",
+        "pos": "adverb",
+        "sentence": "She spoke fearlessly in front of the entire school assembly."
+      },
+      {
+        "word": "fearsome",
+        "from": "fear",
+        "pos": "adjective",
+        "sentence": "The old castle gate was guarded by two fearsome stone dragons."
+      }
+    ]
+  },
+  {
+    "id": "kind-family",
+    "level": "52",
+    "title": "Kind Family",
+    "difficulty": "S",
+    "root": "kind",
+    "derivatives": [
+      {
+        "word": "kindness",
+        "from": "kind",
+        "pos": "noun",
+        "sentence": "A small act of kindness can completely change someone's day."
+      },
+      {
+        "word": "kindly",
+        "from": "kind",
+        "pos": "adverb",
+        "sentence": "The nurse kindly explained everything before the operation."
+      },
+      {
+        "word": "unkind",
+        "from": "kind",
+        "pos": "adjective",
+        "sentence": "It was unkind of him to laugh at her mistake in front of everyone."
+      },
+      {
+        "word": "kindhearted",
+        "from": "kind",
+        "pos": "adjective",
+        "quality": "compound",
+        "sentence": "She's such a kindhearted person; she always checks on her elderly neighbors."
+      }
+    ]
+  },
+  {
+    "id": "data-family",
+    "level": "53",
+    "title": "Data Family",
+    "difficulty": "S",
+    "root": "data",
+    "derivatives": [
+      {
+        "word": "database",
+        "from": "data",
+        "pos": "noun",
+        "quality": "compound",
+        "sentence": "All the customer orders are stored in one central database."
+      },
+      {
+        "word": "dataset",
+        "from": "data",
+        "pos": "noun",
+        "quality": "compound",
+        "sentence": "The researchers used a huge dataset of weather records going back a hundred years."
+      },
+      {
+        "word": "metadata",
+        "from": "data",
+        "pos": "noun",
+        "quality": "compound",
+        "sentence": "The photo's metadata showed exactly when and where it was taken."
+      }
+    ]
+  },
+  {
+    "id": "net-family",
+    "level": "54",
+    "title": "Net Family",
+    "difficulty": "S",
+    "root": "net",
+    "derivatives": [
+      {
+        "word": "network",
+        "from": "net",
+        "pos": "noun",
+        "quality": "compound",
+        "sentence": "She built a strong professional network after years of attending conferences."
+      },
+      {
+        "word": "networking",
+        "from": "network",
+        "pos": "gerund",
+        "sentence": "Networking at industry events helped him land his current job."
+      },
+      {
+        "word": "internet",
+        "from": "net",
+        "pos": "noun",
+        "quality": "compound",
+        "sentence": "The internet went down for two hours in our whole building yesterday."
+      },
+      {
+        "word": "offline",
+        "from": "net",
+        "pos": [
+          "adjective",
+          "adverb"
+        ],
+        "sentence": "You can still read the downloaded article even if you're offline."
+      }
+    ]
+  }
+]

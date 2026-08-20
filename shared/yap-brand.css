@@ -1,0 +1,195 @@
+/* Yap O'Clock brand tokens — add class "yap-brand" on <body> */
+
+html:has(body.yap-brand) {
+  background-color: #e6e7f4;
+}
+
+body.yap-brand {
+  --yap-hot: #f90240;
+  --yap-royal: #01089e;
+  --yap-paper: #eef0fa;
+  --yap-ink: #0b072e;
+  --yap-mist: #a4a5c1;
+  --yap-wine: #981b40;
+  --yap-dust: #6a69a5;
+  --yap-navy: #00003b;
+
+  --bg: #e6e7f4;
+  --bg-app: #e6e7f4;
+  --paper: var(--yap-paper);
+  --surface-0: var(--yap-paper);
+  --surface-1: rgba(238, 240, 250, 0.96);
+  --surface-2: #e4e6f4;
+  --surface-tile: #f5f6fc;
+
+  --ink-1: var(--yap-ink);
+  --ink-2: var(--yap-dust);
+  --ink-3: var(--yap-mist);
+  --ink: var(--yap-ink);
+  --muted: var(--yap-dust);
+  --line: #c4c5d8;
+
+  --accent: var(--yap-hot);
+  --accent-deep: var(--yap-wine);
+  --accent-soft: #fde8ef;
+  --accent-hover: #d60138;
+  --accent-glow: rgba(249, 2, 64, 0.22);
+
+  --tile-face: #f5f6fc;
+  --tile-face-hi: #ffffff;
+  --tile-border: #c4c5d8;
+  --tile-stem: var(--yap-dust);
+  --tile-sel-face: var(--yap-hot);
+  --tile-sel-face-hi: #ff3d6a;
+  --tile-sel-stem: var(--yap-wine);
+  --tile-letter-ink: var(--yap-royal);
+  --tile-score-ink: var(--yap-dust);
+
+  --focus-ring: 0 0 0 3px rgba(249, 2, 64, 0.32);
+  --play-accent-soft: var(--accent-soft);
+
+  --elev-1: 0 1px 3px rgba(11, 7, 46, 0.08), 0 2px 6px rgba(11, 7, 46, 0.05);
+  --elev-2: 0 4px 16px rgba(11, 7, 46, 0.1), 0 1px 4px rgba(11, 7, 46, 0.06);
+  --elev-3: 0 10px 36px rgba(11, 7, 46, 0.14), 0 2px 8px rgba(11, 7, 46, 0.08);
+
+  --notebook-cream: #eef0fa;
+  --notebook-border: 1.5px solid rgba(106, 105, 165, 0.35);
+  --notebook-shadow:
+    0 2px 8px rgba(11, 7, 46, 0.08),
+    0 1px 2px rgba(11, 7, 46, 0.04);
+  --notebook-margin-stripe:
+    linear-gradient(
+      90deg,
+      rgba(249, 2, 64, 0.35) 0,
+      rgba(249, 2, 64, 0.35) 1.5px,
+      transparent 1.5px
+    ) var(--notebook-margin-width) 0 / 100% 100% no-repeat;
+  --notebook-margin-stripe-right:
+    linear-gradient(
+      90deg,
+      transparent calc(100% - 1.5px),
+      rgba(249, 2, 64, 0.35) calc(100% - 1.5px),
+      rgba(249, 2, 64, 0.35) 100%
+    ) calc(100% - var(--notebook-margin-width)) 0 / 100% 100% no-repeat;
+  --notebook-rules:
+    repeating-linear-gradient(
+      180deg,
+      transparent 0,
+      transparent calc(var(--notebook-line) - 1px),
+      rgba(106, 105, 165, 0.35) calc(var(--notebook-line) - 1px),
+      rgba(106, 105, 165, 0.35) var(--notebook-line)
+    ) 0 var(--notebook-rules-offset, var(--notebook-line)) / 100% 100%;
+
+  background-color: #e6e7f4 !important;
+  background-image:
+    radial-gradient(ellipse 90% 55% at 12% -10%, rgba(1, 8, 158, 0.22), transparent 55%),
+    radial-gradient(ellipse 70% 50% at 92% 8%, rgba(249, 2, 64, 0.16), transparent 50%),
+    radial-gradient(ellipse 60% 45% at 50% 100%, rgba(106, 105, 165, 0.18), transparent 55%) !important;
+  background-attachment: fixed;
+  background-repeat: no-repeat;
+}
+
+/* Kill leftover warm/beige menu chrome from the shared shell */
+body.yap-brand #screen-menu,
+body.yap-brand .screen.screen-menu {
+  background: transparent;
+}
+
+body.yap-brand .start-notebook__page {
+  background-color: var(--notebook-cream);
+  border: var(--notebook-border);
+  box-shadow: var(--notebook-shadow);
+}
+
+body.yap-brand .menu-panel {
+  background: transparent;
+  box-shadow: none;
+}
+
+body.yap-brand .site-author {
+  border-top-color: rgba(106, 105, 165, 0.28);
+  background: rgba(238, 240, 250, 0.82);
+}
+
+body.yap-brand .site-author p {
+  color: var(--yap-dust);
+}
+
+body.yap-brand .site-author__name {
+  color: var(--yap-ink);
+}
+
+body.yap-brand .site-author__promo a {
+  color: var(--yap-hot);
+}
+
+/* Journal level cards — cool frames instead of beige */
+body.yap-brand #screen-menu .journal-photo__frame,
+body.yap-brand #screen-menu .level-card-thumb-wrap {
+  background: #d8dbea;
+}
+
+body.yap-brand #screen-menu .level-card-thumb-placeholder {
+  background: linear-gradient(145deg, #e8eaf6, #c8cce0);
+}
+
+body.yap-brand #screen-menu .level-card-text,
+body.yap-brand #screen-menu .level-card-pair {
+  background: #eef0fa;
+}
+
+body.yap-brand #screen-menu .journal-photo__play {
+  background: rgba(11, 7, 46, 0.38);
+}
+
+body.yap-brand #screen-menu .journal-photo:hover {
+  box-shadow:
+    0 2px 4px rgba(11, 7, 46, 0.1),
+    0 10px 24px rgba(11, 7, 46, 0.16),
+    0 0 0 2px var(--accent-glow);
+}
+
+body.yap-brand .letter-tile:hover:not(:disabled):not(.letter-tile--selected) {
+  background: linear-gradient(170deg, #fff 0%, #fde8ef 100%);
+}
+
+body.yap-brand .letter-tile--selected {
+  box-shadow:
+    0 var(--stem-h) 0 var(--tile-sel-stem),
+    0 calc(var(--stem-h) + 3px) 10px rgba(152, 27, 64, 0.28);
+}
+
+body.yap-brand .letter-tile--selected:active:not(:disabled) {
+  box-shadow: 0 0 0 var(--tile-sel-stem), 0 1px 4px rgba(152, 27, 64, 0.16);
+}
+
+body.yap-brand .level-nav-btn {
+  border-color: rgba(1, 8, 158, 0.22);
+}
+
+body.yap-brand #screen-game .game-box {
+  background: rgba(238, 240, 250, 0.9);
+  box-shadow: 0 6px 24px rgba(11, 7, 46, 0.12);
+}
+
+/* Brand mark helpers */
+body.yap-brand .yap-logo--mark {
+  display: block;
+  width: 36px;
+  height: 36px;
+  flex-shrink: 0;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+body.yap-brand .menu-title--with-mark {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.55rem;
+}
+
+body.yap-brand .menu-title--with-mark .yap-logo--mark {
+  width: clamp(40px, 8vw, 52px);
+  height: clamp(40px, 8vw, 52px);
+}
